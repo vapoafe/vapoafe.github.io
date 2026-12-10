@@ -153,9 +153,7 @@ function renderStudyCards() {
       card.setAttribute("data-cat", categoryId);
 
       card.innerHTML = 
-        '<div class="pdf-card-left">' +
-          '</div>' +
-          '<div class="pdf-card-info">' +
+        '<div class="pdf-card-info">' +
             '<span class="pdf-course-tag">' + catLabel + '</span>' +
             '<h4 class="pdf-card-title">' + title + '</h4>' +
           '</div>' +
