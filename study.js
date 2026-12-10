@@ -154,7 +154,6 @@ function renderStudyCards() {
 
       card.innerHTML = 
         '<div class="pdf-card-left">' +
-            '<span>PDF</span>' +
           '</div>' +
           '<div class="pdf-card-info">' +
             '<span class="pdf-course-tag">' + catLabel + '</span>' +
